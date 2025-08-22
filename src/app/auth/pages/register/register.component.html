@@ -1,0 +1,95 @@
+<div class="contenedor">
+  <header>
+    <div class="logo">
+      <a href="/auth/about">
+        <img src="../../../../assets/images/login-dash/meditation-round-svgrepo-com.svg" alt="">
+      </a>
+    </div>
+    <div class="button-back">
+      <a class="reference-link" href="/auth/login"> <i class="fa-solid fa-left-long"></i> Regresar </a>
+    </div>
+  </header>
+
+
+    <section class="formLogin">
+        <div class="contenedor-form">
+            <div class="wallpaper-responsive">
+                <img src="../../../../assets/images/login-dash/relaxation-ico.jpg" alt="">
+            </div>
+            <h2 class="titulo">Registrate</h2>
+            <form   class="formulario"
+                    autocomplete="off"
+                    [formGroup]="miFormulario"
+                    (ngSubmit)="crearUsuario()">
+                <span class="leyenda">Nombre</span>
+                <input  type="name"
+                        placeholder="Escribe tu nombre"
+                        name="nombre"
+                        formControlName = "name">
+
+                <div *ngIf="miFormulario.get('name')?.hasError('required')" class="alert alert-danger">
+                  El nombre es obligatorio.
+                </div>
+                <span class="leyenda">Correo</span>
+                <input  type="email"
+                        placeholder="Escribe tu correo"
+                        name="correo"
+                        formControlName = "email">
+                        <div *ngIf="miFormulario.get('email')?.hasError('email')" class="alert alert-danger">
+                          Ingresa un correo electronico valido.
+                        </div>
+                <span class="leyenda">Contraseña</span>
+                <input  type="password"
+                        placeholder="Escribe tu contraseña"
+                        name="Password"
+                        formControlName = "password">
+                <div *ngIf="miFormulario.get('password')?.hasError('minlength')" class="alert alert-danger">
+                  La contraseña debe tener al menos 8 caracteres.
+                </div>
+                <span class="leyenda">Repite tu contraseña</span>
+                <input  type="password"
+                        placeholder="Escribe tu contraseña"
+                        name="Password"
+                        formControlName = "password2">
+                        <div *ngIf="miFormulario.get('password2')?.hasError('notMatching')">
+                          Las contraseñas no coinciden.
+                        </div>
+
+                <div class=" row warnings">
+                    <div class=" col text-danger">
+                        <p *ngIf="campoNoValido('name')">El nombre es obligatorio</p>
+                        <p *ngIf="campoNoValido('email')">El correo es obligatorio y tiene que ser valido</p>
+                        <p *ngIf="contrasenasnoValidas()"> Los password's no coinciden</p>
+                    </div>
+                </div>
+                <input class="boton" type="submit" value="Enviar">
+            </form>
+            <div class="creaCuenta">
+                <span class="leyenda-cuenta">¿Ya tienes una cuenta?</span>
+                <a routerLink="/auth/login" >Inicia Sesión</a>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="wallpaper">
+        <img src="../../../../assets/images/login-dash/relaxation-ico.jpg" alt="">
+    </section>
+
+    <footer>
+        <section class="redes-sociales">
+            <div class="contenedor-redes">
+                <p>Redes Sociales:</p>
+                <a class="facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a class="instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a class="linkedin"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </section>
+        <section class="firma">
+            <p>L4BC - Todos los derechos reservados</p>
+        </section>
+
+    </footer>
+
+
+</div>

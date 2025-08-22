@@ -1,0 +1,44 @@
+footer{
+  width: 90%;
+  padding:10px;
+  margin: 10px 15px;
+
+  background: rgb(0, 0, 0 ,.3);
+  color: white;
+  border-radius: 10px;
+  position: static;
+  }
+
+footer .redes-sociales .contenedor-redes{
+  padding: 5px;
+  font-size: 30px;
+  text-align: center;
+}
+
+  footer .redes-sociales .contenedor-redes p{
+      font-size: 15px;
+      margin-top: 0px;
+  }
+
+  footer .redes-sociales .contenedor-redes a{
+      color: #fff;
+      padding: 15px;
+      margin: 0px 10px 10px 10px;
+      display: inline-block;
+      border-radius: 5px;
+  }
+  footer .redes-sociales .facebook:hover{ background: #1877f2; }
+  footer .redes-sociales .instagram:hover{ background: #e1306c; }
+  footer .redes-sociales .linkedin:hover{ background:  #1da1f2; }
+
+
+  footer .firma{
+      font-size: 15px;
+      text-align: center;
+      flex-wrap: wrap;
+
+  }
+
+  footer .firma p {
+      margin: 0%;
+  }

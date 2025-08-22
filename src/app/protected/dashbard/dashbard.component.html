@@ -1,0 +1,74 @@
+
+<div class="courses" [style]="background">
+    <!-- HEADER -->
+    <header>
+      <div class="div-cont">
+        <a href="/dashboard/welcome">
+          <i class="fa-solid fa-rotate-left icono"></i>
+          <span>Regresar</span>
+        </a>
+      </div>
+      <div class="div-cont animate__animated animate__flipInX animate__delay-2s" *ngIf="imguser; else agregaImg ">
+          <div>
+            <img src="../../../assets/images/login-dash/meditation-round-svgrepo-com.svg" alt="" style=" width: 50px; border-radius: 100%; background-color: #F5F5F4; padding: 5px; margin:10px">
+          </div>
+          <div class="dataUser"> <img  style="width: 20px; height: 20px; background-size: cover; border-radius: 50%; margin-right: 10px;" class="box" [src]="imguser" referrerPolicy="no-referrer" alt=""> <span>{{nameuser}}</span></div>
+      </div>
+      <ng-template #agregaImg>
+          <div class="div-cont animate__animated animate__flipInX animate__delay-2s">
+            <div style="padding: 5px; align-items: center;border-radius: 100%; margin: 15px;padding: 10px;background-color: #F5F5F4;">
+              <img src="../../../assets/images/login-dash/meditation-round-svgrepo-com.svg" alt="" style=" width: 50px;">
+            </div>
+            <div class="dataUser"> <img  style="width: 20px; height: 20px; background-size: cover; border-radius: 50%; margin-right: 10px;" class="box" [src]="imguser2" alt=""> <span>{{nameuser}}</span>
+            </div>
+          </div>
+      </ng-template>
+      <div class="div-cont">
+        <a href="/dashboard/sesion">
+          <i class="fa-regular fa-user icono"></i>
+          <span>Sesion</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- TITULO -->
+    <div class="titulo-central">
+      <h4>Bienvenido</h4>
+    </div>
+    <!-- SECTION -->
+    <section class="section-cursos">
+      <div class="contenedor-section">
+        <div class="contenedor-curso">
+
+          <div  class="card m-2" (click)="getIndentificator(i)"  style="width: 18rem; margin-bottom: 20px;" *ngFor="let mosaico of mosaicosCurso; let i=index ">
+            <img [src]="mosaico.imagen" class="card-img-top" alt="...">
+            <div class="card-body" style="text-align: center; margin-bottom: 5px;">
+              <h5 class="card-title">{{mosaico.titulo}}</h5>
+              <p class="card-text">{{mosaico.descripcion}}</p>
+              <button  routerLink="/dashboard/contenido-c" class="btn btn-success" type="button"><i class="fa-solid fa-arrow-right" style="margin-right: 15px;"></i>Acceder</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <section class="redes-sociales">
+            <div class="contenedor-redes">
+                <p>Redes Sociales:</p>
+                <a class="facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a class="instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a class="linkedin"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </section>
+        <section class="firma">
+            <p>L4BC - Todos los derechos reservados</p>
+        </section>
+    </footer>
+
+
+
+</div>

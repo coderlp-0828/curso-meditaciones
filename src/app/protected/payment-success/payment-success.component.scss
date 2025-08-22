@@ -1,0 +1,67 @@
+.contenedor{
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../../assets/images/login-dash/mountains-7779007_1920.jpg');
+  /* background: #271f33; */
+  /* width: 100vh; */
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* overflow:auto; */
+  height: 100vh;
+  /* min-height: calc(100vh - 91px - 196px); */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+
+}
+
+.contenedor .content{
+  width: 500px;
+
+  animation: fadeInUp; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 1s; /* don't forget to set a duration! */
+}
+
+.contenedor .content .card{
+  /* flex-direction: row; */
+  background: #f4f2f7;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+
+
+
+}
+
+.contenedor .content .card img{
+  display: block;
+  width: 50px;
+  margin: 0 auto;
+  margin-bottom: 10px;
+
+}
+
+.contenedor .content .card h1, p, h5 {
+  display: block;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.contenedor .content .card button{
+  display: block;
+  width: 60%;
+    /* width: 200px; */
+  margin: 0 auto;
+  background: #b3b7ee;
+  border-radius: 10px;
+  border: #171c64 solid 3px;
+  padding: 10px;
+  font-size: 16px;
+  font-weight:600;
+}
+
+.contenedor .content .card button:hover{
+  background: #171c64;
+  color: #fff;
+  transition: all .3s;
+}

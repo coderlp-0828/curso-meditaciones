@@ -1,0 +1,138 @@
+<div class="contenedor">
+
+    <!-- HEADER -->
+    <header>
+        <div class="sesion" >
+            <a href="/dashboard/sesion"><i class="fa-regular fa-user icono"></i><span>Sesion</span></a>
+        </div>
+
+
+
+
+        <div class="div-cont div-cont animate__animated animate__flipInX animate__delay-2s" *ngIf="imguser; else agregaImg ">
+            <h5 class="center-title"><a href="/dashboard/course-blocks" style="margin: 0; padding: 0;"><i class="fa-solid fa-rotate-left icono me-3"></i>Regresar</a></h5>
+            <div class="dataUser"> <img  style="width: 20px; height: 20px; background-size: cover; border-radius: 50%; margin-right: 10px;" class="box" [src]="imguser" referrerPolicy="no-referrer" alt=""> <span>{{nameuser}}</span></div>
+        </div>
+        <ng-template #agregaImg>
+            <div class="div-cont">
+                <h5><a href="/dashboard/course-blocks ">Regresar</a></h5>
+            <div class="dataUser"> <img  style="width: 20px; height: 20px; background-size: cover; border-radius: 50%; margin-right: 10px;" class="box" [src]="imguser2" alt=""> <span>{{nameuser}}</span></div>
+            </div>
+        </ng-template>
+        <div class="configuracion animate__animated animate__flipInX animate__delay-2s">
+            <div>
+                <a href="/dashboard/configuracion"><i class="fa-solid fa-wrench icono" ></i><span>Configuracion</span></a>
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- SECTION -->
+    <div class="container-fluid contenedor-configuracion">
+        <div class="row justify-content-center ">
+            <div class="col-10 col-sm-8 col-md-6 col-lg-5">
+                <div class="card">
+                    <div class="card-header text-center">Configuracion</div>
+
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                                <label class="form-check-label" for="flexSwitchCheckDefault">Tema Oscuro</label>
+                            </div>
+                        </li>
+                        <li class="list-group-item">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckChecked" checked>
+                                <label class="form-check-label" for="flexSwitchCheckChecked">Configuración de Notificaciones</label>
+                            </div>
+                        </li>
+                        <li class="list-group-item" data-bs-toggle="modal" data-bs-target="#mi-modal-1 " style="cursor:pointer;">
+                            Preferencias de Idioma
+                        </li>
+                        <li class="list-group-item lincencia" data-bs-toggle="modal" data-bs-target="#mi-modal-2" style="cursor:pointer;">
+                            Licencia
+                        </li>
+                        <li class="list-group-item text-center">
+                            <button class="btn btn-primary ">Guardar Cambios</button>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div
+        class="modal fade"
+        id="mi-modal-1"
+        tabindex="-1"
+        aria-hidden="true"
+        aria-labelledby="label-modal-1"
+    >
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Idiomas </h5>
+                        <button class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="exampleRadios" id="exampleRadios1" value="option1" checked>
+                        <label class="form-check-label" for="exampleRadios1">
+                            Español
+                        </label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="exampleRadios" id="exampleRadios2" value="option2">
+                        <label class="form-check-label" for="exampleRadios2">
+                            Ingles
+                        </label>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div
+        class="modal fade"
+        id="mi-modal-2"
+        tabindex="-1"
+        aria-hidden="true"
+        aria-labelledby="label-modal-2"
+    >
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Licencia del producto</h5>
+                        <button class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="form-check" style="height: 200px; padding:15px 0;">
+                        Estas funciones estaran disponibles muy pronto!!
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- FOOTER -->
+
+    <footer>
+        <section class="redes-sociales">
+            <div class="contenedor-redes">
+                <p>Redes Sociales:</p>
+                <a class="facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a class="instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a class="linkedin"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </section>
+        <section class="firma">
+            <p>L4BC - Todos los derechos reservados</p>
+        </section>
+    </footer>
+

@@ -1,0 +1,201 @@
+
+<div class="contenedor">
+
+  <header>
+    <div class="div-cont">
+      <a href="/dashboard/course-blocks">
+        <i class="fa-solid fa-rotate-left icono"></i>
+        <span>Regresar</span>
+      </a>
+    </div>
+    <div class="div-cont animate__animated animate__flipInX animate__delay-2s" *ngIf="imguser; else agregaImg ">
+        <div>
+          <img src="../../../assets/images/login-dash/meditation-round-svgrepo-com.svg" alt="" style=" width: 50px; border-radius: 100%; background-color: #F5F5F4; padding: 5px; margin:10px">
+        </div>
+        <div class="dataUser"> <img  style="width: 20px; height: 20px; background-size: cover; border-radius: 50%; margin-right: 10px;" class="box" [src]="imguser" referrerPolicy="no-referrer" alt=""> <span>{{nameuser}}</span></div>
+    </div>
+    <ng-template #agregaImg>
+        <div class="div-cont animate__animated animate__flipInX animate__delay-2s">
+          <div style="padding: 5px; align-items: center;border-radius: 100%; margin: 15px;padding: 10px;background-color: #F5F5F4;">
+            <img src="../../../assets/images/login-dash/meditation-round-svgrepo-com.svg" alt="" style=" width: 50px;">
+          </div>
+          <div class="dataUser"> <img  style="width: 20px; height: 20px; background-size: cover; border-radius: 50%; margin-right: 10px;" class="box" [src]="imguser2" alt=""> <span>{{nameuser}}</span>
+          </div>
+        </div>
+    </ng-template>
+    <div class="div-cont" style="visibility: hidden;">
+      <a href="/dashboard/sesion">
+        <i class="fa-regular fa-user icono"></i>
+        <span>Sesion</span>
+      </a>
+    </div>
+  </header>
+
+    <!-- SECTION -->
+
+    <div class="container-fluid contenedor-configuracion">
+        <div class="row justify-content-center ">
+            <div class=" col-10 col-sm-7 col-md-5">
+                <div class="card">
+                    <div *ngIf="imguser; else avatar">
+                        <div class="card-header text-center">Tu cuenta</div>
+                        <div class="text-center"  >
+                            <img class="estilo img-thumbnail text-center" [src]="imguser" alt="">
+                        </div>
+                    </div>
+
+                    <ng-template #avatar>
+                        <div class="card-header text-center">Tu cuenta-avatar</div>
+                        <div class="text-center">
+                            <img class="estilo img-thumbnail text-center" [src]="imguser2" alt="">
+                        </div>
+                    </ng-template>
+
+                    <div class="card-body">
+                        <h5 class="card-title text-center">{{nameuser}}</h5>
+                        <h6 class="text-center  text-muted mb-2">{{email}}</h6>
+                        <p class="card-text" style="text-align: center;">Puedes editar los datos de tu perfil y si lo deseas agregar una descrpción</p>
+                        <a href="#" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#mi-modal-6" style="display: block; text-align: center;">Editar </a>
+                    </div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item" data-bs-toggle="modal" data-bs-target="#mi-modal-2" style="cursor:pointer;">Tus cursos</li>
+                        <li class="list-group-item" data-bs-toggle="modal" data-bs-target="#mi-modal-3" style="cursor:pointer;">Favoritos</li>
+                        <li class="list-group-item" data-bs-toggle="modal" data-bs-target="#mi-modal-4" style="cursor:pointer;">Ayuda y Soporte</li>
+                        <li class="list-group-item" data-bs-toggle="modal" data-bs-target="#mi-modal-5" style="cursor:pointer;">licencia del Producto</li>
+                        <!-- <li class="list-group-item" style="cursor:pointer; text-align:center; background-color: brown; color:aliceblue;" (click)="logout()"><span class="cerrar-sesion" style="display: block; margin-right: 10px; padding: 5px;">Cerrar Sesion<i class="fa-solid fa-power-off" style="margin-left: 10px;"></i></span></li> -->
+                        <!-- <a class="cerrar-sesion" href="" (click)="logout()">Cerrar Sesion</a> -->
+                    </ul>
+                </div>
+
+                <div class="mt-3 text-center d-grid gap-2" >
+                    <button class="btn btn-danger .btn-lg" (click)="logout()"><span>Cerrar Sesion</span><i class="fa-solid fa-power-off" style="margin-left: 10px;"></i> </button>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+    <!-- modal 2 (Tus cursos)-->
+    <div
+        class="modal fade"
+        id="mi-modal-2"
+        tabindex="-1"
+        aria-hidden="true"
+        aria-labelledby="label-modal-2"
+    >
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Cursos</h5>
+                        <button  class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="form-check" style="height: 200px; padding:15px 0;">
+                        Estas funciones estan en proceso de desarrollo!!
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+ <!-- modal 3 (Favoritos) -->
+    <div
+        class="modal fade"
+        id="mi-modal-3"
+        tabindex="-1"
+        aria-hidden="true"
+        aria-labelledby="label-modal-3"
+    >
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Favoritos</h5>
+                        <button class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="form-check" style="height: 200px; padding:15px 0;">
+                        Estas funciones estan en proceso de desarrollo!!
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- modal-4 (Ayuda y Soporte) -->
+
+    <div
+    class="modal fade"
+    id="mi-modal-4"
+    tabindex="-1"
+    aria-hidden="true"
+    aria-labelledby="label-modal-4"
+    >
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Soporte</h5>
+                        <button class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="form-check" style="height: 200px; padding:15px 0;">
+                        Estas funciones estan en proceso de desarrollo!!
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+<!-- modal-5 -->
+
+    <div
+    class="modal fade"
+    id="mi-modal-5"
+    tabindex="-1"
+    aria-hidden="true"
+    aria-labelledby="label-modal-5"
+    >
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Licencia del producto</h5>
+                        <button class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="form-check" style="height: 200px; padding:15px 0;">
+                        Estas funciones estan en proceso de desarrollo!!
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <section class="redes-sociales">
+            <div class="contenedor-redes">
+                <p>Redes Sociales:</p>
+                <a class="facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a class="instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a class="linkedin"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </section>
+        <section class="firma">
+            <p>L4BC - Todos los derechos reservados</p>
+        </section>
+    </footer>
+
+
+
+</div>

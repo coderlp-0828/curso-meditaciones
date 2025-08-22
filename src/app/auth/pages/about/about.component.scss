@@ -1,0 +1,330 @@
+.contenedor{
+
+  // width: 100%;
+    // max-width: 1300px;
+    // background: url('../../../../assets/images/login-dash/stones-1058365_1920.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: auto;animation: fadeInDown;
+    animation-duration: 2s;
+
+}
+
+header{
+  width: 90%;
+  /* width: 200px; */
+  // background: rgba(0,0,0, .2);
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../../../../assets/images/login-dash/dewdrops-2432391_1920.jpg');
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin: 10px 15px;
+  border-radius: 10px;
+}
+
+header .logo{
+  display: flex;
+  align-items: center;
+}
+
+header .logo a {
+display: block;
+}
+
+header .logo a img{
+width: 80px;
+border-radius: 100%;
+background: #F5F5F4;
+padding: 5px;
+margin:10px;
+}
+
+header .logo span{
+  display: block;
+  padding:  10px;
+  margin: 0 15px;
+  font-family: 'Raleway';
+  font-weight:600;
+  background: #F5F5F4;
+  border-radius: 10px;
+}
+
+header .button-back{
+  margin: 5px;
+  padding: 10px;
+}
+
+header .button-back a{
+  text-decoration: none;
+  color: #000;
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  border: 4px solid black;
+}
+
+header .button-back a:hover{
+  border: 4px solid white;
+  background: #000;
+  color: #fff;
+  transition: .5s;
+
+}
+
+
+header .menu a{
+  /* display: block; */
+  background-color: #F5F5F4;
+  border-radius: 10px;
+  margin-right: 30px;
+  padding: 10px;
+  text-decoration: none;
+  color: #000;
+
+}
+
+.formLogin{
+    width: 60%;
+    /* width: 200px; */
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+.formLogin .contenedor-form{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.formLogin .contenedor-form .titulo, .wallpaper-responsive{
+    text-align: center;
+    padding-bottom: 20px;
+    display: block;
+    width:100%;
+    // margin:10px;
+
+}
+
+.formLogin .contenedor-form .wallpaper-responsive img{
+    width: 70%;
+    border-radius: 5px;
+}
+
+//No funciona la alineacion de texto. Hay que Revisar
+.formLogin .contenedor-form .texto-contenido {
+    text-align:justify;
+    padding: 15px;
+
+
+}
+
+.formLogin .contenedor-form h2{
+    font-size: 40px;
+}
+
+.formLogin .contenedor-form .leyenda{
+    display: inline-block;
+    font-size: 12px;
+    width: 40%;
+    /* display:  inline-block; */
+    margin: 0px 100px 10px 100px;
+    /* padding: 10px; */
+    /* width: 100%;
+    padding-bottom: 20px; */
+    text-align: start;
+
+
+}
+.formLogin .contenedor-form .formulario input[type="email"],
+.formLogin .contenedor-form .formulario input[type="password"]
+{
+    width: 40%;
+    /* display:  inline-block; */
+    margin: 0px 100px 30px 100px;
+    padding: 10px;
+    border: none;
+    border-bottom: solid 2px #ccc;
+
+}
+
+.formLogin .contenedor-form .boton{
+    width: 40%;
+    /* display:  inline-block; */
+    margin: 0px 100px 30px 100px;
+    padding: 10px;
+}
+
+
+.formLogin .contenedor-form .creaCuenta a{
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+.formLogin .contenedor-form .boton-Google{
+    // width: 40%;
+    /* display:  inline-block; */
+    // margin: 0px 100px 30px 100px;
+    padding: 35px 0px;
+}
+
+
+.wallpaper{
+    border-radius: 3px;
+    width: 40%;
+    /* width: 200px; */
+    background: rgba(255, 255, 255, .1);
+    margin: 20px;
+    border-radius: 30px;
+
+}
+
+.wallpaper img{
+
+    width: 100%;
+    /* height: 100%; */
+    border-radius: 30px;
+}
+
+footer{
+  width: 90%;
+  padding:10px;
+  margin: 10px 15px;
+  background: rgb(0, 0, 0 ,.3);
+  color: white;
+  border-radius: 3px;
+}
+footer .redes-sociales .contenedor-redes{
+    /* display: flex;
+    flex-direction: column; */
+    /* display: flex; */
+    padding: 5px;
+    font-size: 30px;
+    text-align: center;
+
+}
+
+footer .redes-sociales .contenedor-redes p{
+    font-size: 15px;
+    margin-top: 0px;
+}
+
+footer .redes-sociales .contenedor-redes a{
+    color: #fff;
+    padding: 15px;
+    margin: 0px 10px 10px 10px;
+    display: inline-block;
+    border-radius: 5px;
+}
+footer .redes-sociales .facebook:hover{ background: #1877f2; }
+footer .redes-sociales .instagram:hover{ background: #e1306c; }
+footer .redes-sociales .linkedin:hover{ background:  #1da1f2; }
+
+
+footer .firma{
+    font-size: 15px;
+    text-align: center;
+    flex-wrap: wrap;
+
+}
+
+footer .firma p{
+    margin: 0%;
+}
+
+
+@media screen and (max-width: 1000px) {
+
+    .formLogin {
+        width: 70%;
+    }
+
+    .wallpaper {
+        display: none;
+    }
+
+
+}
+
+@media screen and (max-width: 650px){
+
+    header {
+        justify-content:space-around;
+    }
+
+    header .logo a img{
+        width: 50px;
+    }
+    header .button-back{
+      margin: 0;
+    }
+    header .button-back a{
+      font-size: 10px;
+    }
+
+    .formLogin {
+        width: 80%;
+    }
+
+
+}
+
+
+@media screen and (max-width: 440px){
+
+    header{
+        justify-content:space-around;
+        border-radius: 10px;
+    }
+    header .logo{
+        display: none;
+    }
+
+    header .menu {
+        margin: 25px;
+
+    }
+
+    header .menu a{
+        margin: 10px;
+    }
+
+}
+
+@media screen and (max-width: 392px){
+
+
+
+    header .menu {
+        margin: 0px;
+    }
+    header .menu .reference-about {
+        margin: 5px;
+        display: block;
+        text-align: center;
+    }
+
+    header .menu .reference-link {
+        margin: 5px;
+        display: block;
+        text-align: center;
+    }
+
+    .formLogin {
+        width: 100%;
+    }
+}
+

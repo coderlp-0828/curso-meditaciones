@@ -1,0 +1,453 @@
+<div class="contenedor">
+
+    <!-- HEADER -->
+    <header>
+        <div>
+            <a  href="/dashboard/course-blocks"><i class="fa-solid fa-rotate-left icono"></i><span>Regresar</span></a>
+        </div>
+        <div class="div-cont div-cont animate__animated animate__flipInX animate__delay-2s" *ngIf="imguser; else agregaImg ">
+          <div>
+            <img src="../../../assets/images/login-dash/meditation-round-svgrepo-com.svg" alt="" style=" width: 50px; border-radius: 100%; background-color: #F5F5F4; padding: 5px; margin:10px">
+          </div>
+          <div class="dataUser"> <img  style="width: 20px; height: 20px; background-size: cover; border-radius: 50%; margin-right: 10px;" class="box" [src]="imguser" referrerPolicy="no-referrer" alt=""> <span>{{nameuser}}</span></div>
+        </div>
+        <ng-template #agregaImg>
+            <div class="div-cont div-cont animate__animated animate__flipInX animate__delay-2s">
+              <div>
+                <img src="../../../assets/images/login-dash/meditation-round-svgrepo-com.svg" alt="" style=" width: 50px; border-radius: 100%; background-color: #F5F5F4; padding: 5px; margin:10px">
+              </div>
+              <div class="dataUser"> <img  style="width: 20px; height: 20px; background-size: cover; border-radius: 50%; margin-right: 10px;" class="box" [src]="imguser2" alt=""> <span>{{nameuser}}</span>
+              </div>
+            </div>
+        </ng-template>
+
+        <div>
+          <a  href="/dashboard/sesion"><i class="fa-regular fa-user icono"></i><span>Sesion</span></a>
+            <!-- <a href="/dashboard/configuracion"><i class="fa-solid fa-wrench icono" ></i><span>Configuracion</span></a> -->
+        </div>
+
+    </header>
+
+    <!-- justify-content-center -->
+
+
+    <!-- SECTION -->
+    <div class="container-fluid contenedor-configuracion ">
+
+        <div class="row align-items-center justify-content-center ">
+
+            <div class="col-10 col-md-6 columna">
+
+                <!-- VIDEO -->
+                <div class="row box-video justify-content-center">
+                    <div class="col columna ">
+                        <div class="youtube-wraper">
+                            <div class="video-youtube">
+                                <iframe [src]="SesionZoom" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LISTA DEL SEMINARIO - RESPONSIVO: MENU VISIBLE > 1000PX -->
+
+                <div class="row lista-seminario">
+                    <div class="col col-12 columna">
+                        <div class="card bg-dark">
+                            <div class="card-header bg-white">
+                                <ul class="nav nav-tabs justify-content-center" id="pills-tab" role="tablist">
+                                    <!-- <li class="nav-item">
+                                        <a class="nav-link active" aria-current="page" href="#">Active</a>
+                                    </li> -->
+                                    <li class="nav-item" role="presentation">
+                                        <a class="nav-link  active" id="pills-seminario1-tab" data-bs-toggle="pill" data-bs-target="#pills-seminario1" role="tab" aria-controls="pills-seminario" aria-selected="true" href="">Seminarios</a>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <a class="nav-link" id="pills-experiencia1-tab" data-bs-toggle="pill" data-bs-target="#pills-experiencia1" type="button" role="tab" aria-controls="pills-profile" aria-selected="false" href="">Experiencias</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="card-body bg-dark">
+                                <div class="tab-content" id="pills-tabContent">
+                                    <div class="tab-pane fade show active" id="pills-seminario1" role="tabpanel" aria-labelledby="pills-seminario-tab" tabindex="0">
+                                        <h5 class="card-title text-light">{{tituloBloque}}</h5>
+                                            <!-- <div class=" col justify-content-center"> -->
+                                        <div class="list-group list-group-flush rounded">
+                                            <button *ngFor=" let seminario of seminarios, let i, let i2 = index" type="button" (click)="seleccionSeminario(i,i2)" [ngClass]="active === i2 ? 'list-group-item list-group-item-action active':'list-group-item list-group-item-action'" >{{seminario.tituloSeminario}}</button>
+                                        </div>
+                                    </div>
+                                    <div class="tab-pane fade" id="pills-experiencia1" role="tabpanel" aria-labelledby="pills-experiencia1-tab" tabindex="0">
+                                        <h5 class="card-title text-light ">Experiencias Guardadas</h5>
+                                        <div *ngIf="filterListExp.length === 0;else agregaExp" class="rounded m-2">
+                                            <ul class="list-group list-group-flush rounded">
+                                                <li class="list-group-item text-center">No hay experiencias guardadas</li>
+                                            </ul>
+
+                                        </div>
+                                        <ng-template #agregaExp>
+                                            <ul class="list-group list-group-flush rounded">
+                                                <li *ngFor="let exp of filterListExp, let i" class="list-group-item d-flex justify-content-between align-items-center p-1 mb-2 rounded">
+                                                    <span class="m-1">{{exp.meditacion}}</span>
+                                                    <div>
+                                                        <button (click)="identifyButtonExp(i)" class="btn btn-success m-1" data-bs-toggle="modal" data-bs-target="#experience"><i class="fa-regular fa-eye"></i></button>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </ng-template>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MENU DEL CURSO -->
+                <div class="row menu-curso">
+                    <div class="col col-12 columna">
+                        <div class="card bg-dark p-2">
+                            <div class="card-header mx-auto bg-white responsive">
+                              <ul class="nav nav-pills mb-3 rounded" id="pills-tab" role="tablist">
+                                  <li class="nav-item" role="presentation">
+                                      <button class="nav-link active responsive-element" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true"> <i class="fa-regular fa-folder"></i><span>Recursos</span> </button>
+                                  </li>
+                                  <li class="nav-item" role="presentation">
+                                      <button (click)="limpiaBandera()" class="nav-link responsive-element" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false" ><i class="fa-regular fa-circle-play"></i><span>Meditaciones</span> </button>
+                                  </li>
+                                  <li class="nav-item" role="presentation">
+                                      <button (click)="limpiaBandera()" class="nav-link responsive-element" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact" aria-selected="false" ><i class="fa-brands fa-youtube"></i><span>Videos</span></button>
+                                  </li>
+                                  <li class="nav-item" role="presentation">
+                                      <button (click)="limpiaBandera()" class="nav-link responsive-element" id="pills-audio-video-tab" data-bs-toggle="pill" data-bs-target="#pills-audio-video" type="button" role="tab" aria-controls="pills-audio-video" aria-selected="false" ><i class="fa-solid fa-headphones"></i><span>Audios (Videos)</span></button>
+                                  </li>
+                                  <li class="nav-item" role="presentation">
+                                      <button (click)="limpiaBandera()" class="nav-link responsive-element" id="pills-tareas-tab" data-bs-toggle="pill" data-bs-target="#pills-tareas" type="button" role="tab" aria-controls="pills-tareas" aria-selected="false"><i class="fa-solid fa-list-check"></i><span>Tareas y mas</span></button>
+                                  </li>
+                              </ul>
+                          </div>
+                            <div class="card-body">
+                                <div class="tab-content" id="pills-tabContent">
+                                    <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+                                        <ul class="list-group list-group-flush rounded">
+                                            <li *ngFor="let Documento of Documentos, let i, let i2 = index" (click)="onClickMenu(i2)" [ngClass]="activeMenu === i2 && activeResourse === true ? 'list-group-item list-group-item-action active':'list-group-item list-group-item-action'">
+                                              <a style="text-decoration: none;" [href]="Documento.ruta" target="_blank">
+                                                <div class="d-flex align-items-center justify-content-start">
+                                                  <div>
+                                                    <i class="fa-solid fa-file-pdf pdf-arch me-3"></i>
+                                                  </div>
+                                                  <div>
+                                                    <a class="d-flex" style="text-align: start;" target="_blank">{{Documento.documento}}</a>
+                                                  </div>
+                                                </div>
+                                              </a>
+
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+                                        <ul class="list-group list-group-flush rounded">
+                                            <li *ngFor="let audio of audiosSeminario,let i, let i2 = index" (click)="onClickMenu(i2)" [ngClass]="activeMenu === i2 && activeResourse === true ? 'list-group-item list-group-item-action active':'list-group-item list-group-item-action'">
+                                                <div class="d-flex align-items-center justify-content-start">
+                                                    <div class="d-flex">
+                                                        <div>
+                                                            <i class="fa-solid fa-file-audio audio-arch me-3"></i>
+                                                        </div>
+                                                    </div>
+                                                    <div>
+                                                        <div>
+                                                            <a class=" d-flex" style="text-align: start;" [href]="audio.ruta" target="_blank" >{{audio.tituloAudio}}</a>
+                                                        </div>
+                                                    </div>
+                                                    <div class="ms-auto">
+                                                        <div class="d-flex">
+                                                            <div>
+                                                                <span class="d-flex justify-content-end text-body-secondary fst-italic fw-light ms-4" style="text-align: start;">{{audio.duracion}}</span>
+                                                            </div>
+                                                            <div>
+                                                                <button (click)="identifyButton(i)" type="button" class="btn btn-primary ms-3" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+                                                                    <i class="fa-solid fa-pen-to-square"></i>
+                                                                </button>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-pane fade" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                                        <ul class="list-group list-group-flush rounded">
+                                            <li *ngFor="let video of recursosVideos, let i, let i2=index" (click)="onClickMenu(i2)" [ngClass]="activeMenu === i2 && activeResourse === true ? 'list-group-item list-group-item-action active':'list-group-item list-group-item-action'">
+                                                <div  (click)="cambiarVideo(video.ruta)" class="d-flex align-items-center justify-content-start">
+                                                    <div class="d-flex">
+                                                        <div>
+                                                            <i class="fa-solid fa-file-video video-arch me-3"></i>
+                                                        </div>
+                                                    </div>
+                                                    <div>
+                                                        <div>
+                                                            <a  class="d-flex" style="text-align: start; cursor: pointer;"  target="_blank">{{video.nombreVideo}}</a>
+                                                        </div>
+                                                        <!-- [href]="video.ruta" -->
+                                                    </div>
+                                                    <div class="ms-auto">
+                                                        <div class="d-flex align-items-center">
+                                                            <div>
+                                                                <span class="d-flex text-body-secondary fst-italic fw-light ms-4" style="text-align: start;">{{video.duracion}}</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <div class=" p-2 m-2 bg-light rounded">
+                                              <a (click)="limpiaBandera()" href="https://drive.google.com/drive/folders/1sluNu3YOZ_gxniWwbab--9PwPUsfPHkZ?usp=share_link" target="_blank" style="display: block;" >
+                                                <div class=" d-grid gap-2">
+                                                  <button type="button" class="btn btn-success">
+                                                    <i style ="text-decoration:none; color: aliceblue;" class="fa-solid fa-download"></i>
+                                                  </button>
+                                                </div>
+
+                                              </a>
+
+                                            </div>
+                                        </ul>
+                                    </div>
+                                    <div class="tab-pane fade" id="pills-audio-video" role="tabpanel" aria-labelledby="pills-audio-video-tab" tabindex="0">
+                                        <ul class="list-group list-group-flush rounded">
+                                            <li *ngFor="let audioVideo of recursosAudiosVideos, let i, let i2=index" (click)="onClickMenu(i2)" [ngClass]="activeMenu === i2 && activeResourse === true ? 'list-group-item list-group-item-action active':'list-group-item list-group-item-action'">
+                                              <a style="text-decoration: none;" [href]="audioVideo.ruta" target="_blank">
+                                                <div class="d-flex align-items-center justify-content-start">
+                                                  <div class="d-flex">
+                                                      <div>
+                                                          <i class="fa-regular fa-file-audio video-arch me-3"></i>
+                                                      </div>
+                                                  </div>
+                                                  <div>
+                                                      <div>
+                                                          <a  class="d-flex" style="text-align: start;"  target="_blank">{{audioVideo.nombreVideo}}</a>
+                                                      </div>
+                                                  </div>
+                                                  <div class="ms-auto">
+                                                      <div class="d-flex align-items-center">
+                                                          <div>
+                                                              <span class="d-flex text-body-secondary fst-italic fw-light ms-4" style="text-align: start;">{{audioVideo.duracion}}</span>
+                                                          </div>
+                                                      </div>
+                                                  </div>
+                                              </div>
+                                              </a>
+
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="tab-pane fade" id="pills-tareas" role="tabpanel" aria-labelledby="pills-tareas-tab" tabindex="0">
+                                        <ul  class="list-group list-group-flush rounded">
+                                            <li  *ngFor="let test of recursosTest, let i, let i2=index" (click)="onClickMenu(i2)" [ngClass]="activeMenu === i2 && activeResourse === true ? 'list-group-item list-group-item-action active':'list-group-item list-group-item-action'">
+                                              <a style="text-decoration:none;"  [href]="test.ruta" target="_blank">
+                                                <div class="d-flex align-items-center justify-content-start">
+                                                  <div>
+                                                      <i class="fa-solid fa-file-lines test-arch"></i>
+                                                  </div>
+                                                  <div>
+                                                      <a class="d-flex" style="text-align: start;" [href]="test.ruta" target="_blank">{{test.nombreDocumento}}</a>
+                                                  </div>
+                                                </div>
+                                              </a>
+
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <!-- <div class="tab-pane fade" id="pills-disabled" role="tabpanel" aria-labelledby="pills-disabled-tab" tabindex="0">cuarto</div> -->
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODAL DE CREACION DE EXPERIENCIA-->
+
+            <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-4 fw-medium mx-auto" id="staticBackdropLabel">Experiencia</h1>
+                            <button  (click)="depurarBandSave()" type="button" class="btn-close m-0" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div    class="modal-body bg-dark text-bg-dark"
+                                [formGroup]="formExperiencia"
+                                (ngSubmit)="saveExperience()">
+                            <div class="form-group mb-3">
+                                <label for="nombre">Meditacion realizada:</label>
+                                <!-- <input type="text" id="nombre" class="form-control" placeholder="Ingrese su nombre"> -->
+                                <h5 class="m-2">{{nombreExp}}</h5>
+                            </div>
+                            <div class="form-group mb-3">
+                                <label for="fecha">Fecha:</label>
+                                <h6 class="m-2"> {{fechaExp}}</h6>
+                                <!-- <input  type="date" id="fecha" class="form-control" formControlName = "fecha"> -->
+                            </div>
+                            <div class="form-group mb-3">
+                                <label for="tiempo">Tiempo meditado ( hr's : min's ): </label>
+                                <h6 class="m-2"> {{tiempoExp}}</h6>
+                                <!-- <input  type="time"  id="tiempo" class="form-control" formControlName = "tiempo"> -->
+                            </div>
+                            <div class="form-group mb-3">
+                                <label for="experiencia">¿Como te Sientes?</label>
+                                <textarea  id="experiencia"  rows="3"  class="form-control" placeholder="Describe tu experiencia antes y despues de la meditacion" formControlName = "experiencia"></textarea>
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <!-- <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button> -->
+                            <div *ngIf="guardarModal">
+                                <button (click)="saveExperience()" type="button" class="btn btn-primary" data-bs-dismiss="modal" [disabled] ="formExperiencia.invalid">Guardar</button>
+                            </div>
+                            <div *ngIf="actualizacionModal">
+                                <button (click)="saveExpUpdate()" type="button" class="btn btn-primary" data-bs-dismiss="modal" [disabled] ="formExperiencia.invalid">Guardar Act</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LISTA DE SEMINARIOS PARA PANTALLA COMPLETA -->
+
+            <div class="col-12 col-md-3 columna lista-seminarios1">
+                <!-- LISTA DE SMINARIOS NUEVA -->
+                <div class="card bg-dark">
+                    <div class="card-header bg-white">
+                        <ul class="nav nav-tabs justify-content-center" id="pills-tab" role="tablist">
+                            <!-- <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Active</a>
+                            </li> -->
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link  active" id="pills-seminario-tab" data-bs-toggle="pill" data-bs-target="#pills-seminario" role="tab" aria-controls="pills-seminario" aria-selected="true" href="">Seminarios</a>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <a class="nav-link" id="pills-experiencia-tab" data-bs-toggle="pill" data-bs-target="#pills-experiencia" type="button" role="tab" aria-controls="pills-profile" aria-selected="false" href="">Experiencias</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card-body bg-dark">
+                        <div class="tab-content" id="pills-tabContent">
+                            <div class="tab-pane fade show active" id="pills-seminario" role="tabpanel" aria-labelledby="pills-seminario-tab" tabindex="0">
+                                <h5 class="card-title text-light">{{tituloBloque}}</h5>
+                                    <!-- <div class=" col justify-content-center"> -->
+                                <div class="list-group list-group-flush rounded">
+                                    <button *ngFor=" let seminario of seminarios, let i, let i2 = index" type="button" (click)="seleccionSeminario(i,i2)" [ngClass]="active === i2 ? 'list-group-item list-group-item-action active':'list-group-item list-group-item-action'" >{{seminario.tituloSeminario}}</button>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-experiencia" role="tabpanel" aria-labelledby="pills-experiencia-tab" tabindex="0">
+                                <h5 class="card-title text-light ">Experiencias Guardadas</h5>
+                                <div *ngIf="filterListExp.length === 0;else agregaExp" class="rounded m-2">
+                                    <ul class="list-group list-group-flush rounded">
+                                        <li class="list-group-item text-center">No hay experiencias guardadas</li>
+                                    </ul>
+
+                                </div>
+                                <ng-template #agregaExp>
+                                    <ul class="list-group list-group-flush rounded">
+                                        <li *ngFor="let exp of filterListExp, let i" class="list-group-item d-flex justify-content-between align-items-center p-1 mb-2 rounded">
+                                            <span class="m-1">{{exp.meditacion}}</span>
+                                            <div>
+                                                <button (click)="identifyButtonExp(i)" class="btn btn-success m-1" data-bs-toggle="modal" data-bs-target="#experience"><i class="fa-regular fa-eye"></i></button>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </ng-template>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL PARA MOSTRAR EXPERIENCIA-->
+
+    <div class="modal fade" id="experience" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="experienceLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-4 fw-medium mx-auto" id="staticBackdropLabel">Tus notas</h1>
+                    <button (click)="depurarBandSave()" type="button" class="btn-close m-0" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body bg-dark text-bg-dark">
+                    <div class="form-group mb-3">
+                        <label class="card-subtitle text-bg-secondary p-1 rounded" for="nombre">Meditacion realizada:</label>
+                        <!-- <input type="text" id="nombre" class="form-control" placeholder="Ingrese su nombre"> -->
+                        <h6 class="m-2 card-title">{{indiceExperiencia.meditacion}}</h6>
+                    </div>
+                    <hr>
+                    <div class="form-group mb-3">
+                        <label class="card-subtitle text-bg-secondary p-1 rounded" for="fecha">Fecha:</label>
+                        <p class="m-2 card-text">{{indiceExperiencia.fecha}}</p>
+                    </div>
+                    <hr>
+                    <div class="form-group mb-3">
+                        <label class="card-subtitle text-bg-secondary p-1 rounded" for="tiempo">Tiempo meditado:</label>
+                        <p class="m-2 card-text">{{indiceExperiencia.tiempo}} hr's</p>
+                    </div>
+                    <hr>
+                    <div class="form-group mb-3">
+                        <label class="card-subtitle text-bg-secondary p-1 rounded" for="experiencia">Tu experiencia: </label>
+                        <div>
+                            <p class="m-2 card-text exp-cont" style="white-space: pre;">{{indiceExperiencia.experiencia}}</p>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button (click)="ActualizaExp()" type="button" class="btn btn-primary" data-bs-dismiss="modal"  data-bs-toggle="modal" data-bs-target="#staticBackdrop"><i class="fa-solid fa-pen me-3"></i>Editar</button>
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#advetencia1"><i class="fa-solid fa-trash me-3"></i>Borrar</button>
+                    <!-- (click)="saveExperience()" [disabled] ="formExperiencia.invalid"-->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DE ADVERTENCIA -->
+
+    <div class="modal fade" id="advetencia1" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="advetencia1Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-4 fw-medium mx-auto" id="staticBackdropLabel">Advertencia</h1>
+                    <button (click)="depurarBandSave()" type="button" class="btn-close m-0" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body bg-dark text-bg-dark">
+                    <hr>
+                    <div class="form-group mb-3">
+                        <!-- <label class="card-subtitle text-bg-secondary p-1 rounded" for="nombre">Meditacion realizada:</label> -->
+                        <!-- <input type="text" id="nombre" class="form-control" placeholder="Ingrese su nombre"> -->
+                        <h6 class="m-2 card-title">¿Estas seguro de eliminar esta Experiencia?</h6>
+                    </div>
+                    <hr>
+                </div>
+                <div class="modal-footer">
+                    <button (click)="depurarBandSave()" type="button" class="btn btn-primary" data-bs-dismiss="modal">No</button>
+                    <button (click)="eliminaExp(indiceExperiencia.id)" type="button" class="btn btn-danger" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#advetencia1"><i class="fa-solid fa-trash me-3"></i>Si</button>
+                    <!-- (click)="saveExperience()" [disabled] ="formExperiencia.invalid"-->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <section class="redes-sociales">
+            <div class="contenedor-redes">
+                <p>Redes Sociales:</p>
+                <a class="facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a class="instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a class="linkedin"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </section>
+        <section class="firma">
+            <p>L4BC - Todos los derechos reservados</p>
+        </section>
+    </footer>
+</div>

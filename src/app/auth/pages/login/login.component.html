@@ -1,0 +1,71 @@
+
+    <div class="contenedor">
+
+    <header>
+        <div class="logo">
+          <a href="/auth/about">
+            <img src="../../../../assets/images/login-dash/meditation-round-svgrepo-com.svg" alt="">
+          </a>
+        </div>
+
+    </header>
+
+    <section class="formLogin">
+        <div class="contenedor-form">
+            <div class="wallpaper-responsive">
+                <img src="../../../../assets/images/login-dash/relaxation-ico.jpg" alt="">
+            </div>
+            <h2 class="titulo">Login</h2>
+            <form   class="formulario"
+                    autocomplete="off"
+                    [formGroup]="loginForm"
+                    (ngSubmit)="login()">
+                <span class="leyenda">Correo</span>
+                <input type="email" placeholder="Escribe tu correo" name="correo"  formControlName = "email">
+                <div *ngIf="loginForm.get('email')?.hasError('email')" class="alert alert-danger">
+                  Ingresa un correo electrónico válido.
+                </div>
+                <span class="leyenda">Contraseña</span>
+                <input type="password" placeholder="Escribe tu Contraseña" name="Password"  formControlName = "password">
+                <div *ngIf="loginForm.get('password')?.hasError('minlength')" class="alert alert-danger">
+                  La contraseña debe tener al menos 8 caracteres.
+                </div>
+                <input class="boton" type="submit" value="Enviar"  [disabled] ="loginForm.invalid">
+                <div>
+                    <input type="checkbox" id="cbox1" value="first_checkbox" formControlName="remember"> <label style="margin-left: 10px; margin-bottom:10px;" for="cbox1">Recordar Usuario</label>
+                </div>
+
+            </form>
+            <div class="creaCuenta">
+                <span class="leyenda-cuenta">¿No tienes una cuenta?</span>
+                <a href="/auth/registro">Crea tu cuenta</a>
+            </div>
+
+            <div class="boton-Google">
+                <div #googleBtn></div>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="wallpaper">
+        <img src="../../../../assets/images/login-dash/relaxation-ico.jpg" alt="">
+    </section>
+
+    <footer>
+        <section class="redes-sociales">
+            <div class="contenedor-redes">
+                <p>Redes Sociales:</p>
+                <a class="facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a class="instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a class="linkedin"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </section>
+        <section class="firma">
+            <p>L4BC - Todos los derechos reservados</p>
+        </section>
+    </footer>
+</div>
+
+
+

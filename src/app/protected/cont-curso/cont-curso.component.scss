@@ -1,0 +1,474 @@
+.contenedor{
+    // background: #000000;  /* fallback for old browsers */
+    // background: -webkit-linear-gradient(to right, #434343, #000000);  /* Chrome 10-25, Safari 5.1-6 */
+    // background: linear-gradient(to right, #434343, #000000); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../../assets/images/login-dash/tree.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    animation: fadeInLeft;
+    animation-duration: 2s;
+    /* margin: auto; */
+
+}
+
+header{
+    width: 100%;
+    /* width: 200px; */
+    background: rgba(0,0,0, .5);
+    margin-bottom: 5px;
+    /* border-radius: 8px; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    margin: 10px 15px;
+    border-radius: 10px;
+
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    /* justify-content: center; */
+    justify-content:space-around;
+    color: white;
+
+}
+
+header div {
+    text-align: center;
+}
+
+header div a:hover{
+  animation: pulse;
+  animation-duration: 1s;
+}
+
+header div .center-title{
+    border: solid white 1px;
+    padding: 15px;
+    border-radius: 30px;
+}
+
+header div .center-title:hover{
+    animation: pulse;
+    animation-duration: 1s;
+}
+
+header div a{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    padding: 10px 0;
+}
+
+header div a .icono{
+    /* margin-right: 15px; */
+    font-size: 25px;
+    color: white;
+
+}
+
+header div a span {
+
+    display: block;
+    margin: 10px 0;
+}
+
+.estilo{
+    width:50%;
+    border-radius: 100%;
+    margin:20px;
+}
+.cerrar-sesion{
+    color:rgb(82, 73, 73);
+    text-decoration: none;
+    // padding: 15px;
+}
+
+.contenedor-configuracion{
+    // background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../../assets/images/login-dash/beach-7637946_1920.jpg');
+    // background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../../../assets/images/login-dash/tree.jpg');
+    // background-position: center;
+    // background-size: cover;
+    background-repeat: no-repeat;
+    min-height: calc(100vh - 91px - 196px);
+    // padding: 15px;
+    /* border-radius: 1%; */
+    overflow:auto;
+    // padding: 30px;
+    /* border-radius: 1%; */
+}
+
+.titulo-curso{
+    color: #fff;
+}
+.contenedor-configuracion .row{
+    padding: 10px 0;
+}
+
+.lista-seminarios1{
+    // background: #ccc;
+
+    // background: #000000;  /* fallback for old browsers */
+    // background: -webkit-linear-gradient(to right, #434343, #000000);  /* Chrome 10-25, Safari 5.1-6 */
+    // background: linear-gradient(to right, #434343, #000000);
+    background-color: var(--bs-dark);
+    padding: 10px 10px;
+    margin-left: 80px;
+    border-radius: 10px;
+}
+
+// ***** ESTILOS PARA EL AVTIVE DEL MENU DE RECURSOS *****
+
+.card-body div div ul .active{
+    background-color: var(--bs-dark);
+    border:solid #fff 1px;
+}
+.card-body div div ul li div div a{
+    color:var(--bs-dark);
+    text-decoration: none;
+}
+.card-body div div ul .active div div a{
+    color:aliceblue;
+    text-decoration: none;
+}
+
+.card-body div div ul .active div div i{
+    color:aliceblue;
+}
+
+// .card-body div div ul .active div div a:hover{
+//     color:#fff;
+// }
+.lista-seminario div div div div div .list-group {
+    max-height: 300px;
+    overflow:scroll;
+    -webkit-overflow-scrolling: touch;
+}
+.lista-seminario div div div div div div .active{
+    background-color: var(--bs-dark);
+    border:solid #fff 1px;
+}
+
+.lista-seminarios1 div div div div .list-group {
+    max-height: 300px;
+    overflow:scroll;
+    -webkit-overflow-scrolling: touch;
+}
+.lista-seminarios1 div div div div div .active{
+    background-color: var(--bs-dark);
+    border:solid #fff 1px;
+}
+
+.col {
+    text-align: center;
+}
+.box-video .columna .youtube-wraper {
+    width: 80%;
+    margin: auto;
+}
+
+.box-video .columna .youtube-wraper .video-youtube{
+    border: 5px solid black;
+    border-radius: 5px;
+    height: 0;
+	overflow: hidden;
+	padding-bottom: 56.25%;
+	padding-top: 30px;
+	position: relative;
+
+}
+
+.box-video .columna .youtube-wraper .video-youtube iframe{
+
+    height: 100%;
+	left: 0;
+	position: absolute;
+	top: 0;
+	width: 100%;
+}
+
+.responsive ul li .responsive-element{
+  display: flex;
+  flex-direction: column;
+
+}
+
+    .nav-pills .nav-item .nav-link {
+        background-color: var(--bs-card-cap-color);
+        color: rgb(58, 58, 58);
+    }
+
+    .nav-pills .nav-item .nav-link.active {
+        // background-color: #000;
+        // background: #000000;  /* fallback for old browsers */
+        // background: -webkit-linear-gradient(to right, #434343, #000000);  /* Chrome 10-25, Safari 5.1-6 */
+        // background: linear-gradient(to right, #434343, #000000);
+        // background: rgba(0, 0, 0, 0.03);
+
+        // background: #212529;
+        background-color: var(--bs-dark);
+        color: #fff;
+    }
+
+
+    // .recursos {
+        // color:#000;
+        // margin-left: 15px;
+        // text-decoration: none;
+        // align-items: center;
+
+    // }
+
+    .pdf-arch {
+        color:rgb(131, 17, 17);
+        font-size: 18px;
+        // align-items: center;
+    }
+
+    .audio-arch {
+        color:rgb(17, 82, 131);
+        font-size: 18px;
+        // align-items: center;
+    }
+
+    .video-arch{
+        color:#2B2D42;
+        font-size: 18px;
+        // align-items: center;
+    }
+
+    .test-arch{
+        color:rgb(6, 120, 74);
+        font-size: 18px;
+        // align-items: center;
+        margin-right: 10px;
+    }
+
+
+
+
+.lista-seminario {
+    // background: #000000;  /* fallback for old browsers */
+    // background: -webkit-linear-gradient(to right, #434343, #000000);  /* Chrome 10-25, Safari 5.1-6 */
+    // background: linear-gradient(to right, #434343, #000000); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    background-color: var(--bs-dark);
+    border-radius: 10px;
+    display: none;
+}
+
+.col .video{
+    padding: 10px;
+}
+.col .listaVideos{
+
+    padding: 10px;
+}
+
+// .menu-curso .responsive{
+//   display: none;
+// }
+
+
+.col .navagacion-opciones{
+    padding: 10px;
+
+}
+
+
+.col .borde-superior{
+border-top: solid 4px #4f505043 ;
+}
+
+.exp-cont{
+    padding: 10px;
+    border: solid 1px white ;
+    max-width: 466px;
+    border-radius: 12px;
+}
+
+
+footer{
+  width: 90%;
+  padding:10px;
+  margin: 10px 15px;
+  /* margin: 20px 20px 5px 20px;   ; */
+
+  background: rgb(0, 0, 0 ,.3);
+  color: white;
+  border-radius: 10px;
+  position: static;
+  }
+
+  footer .redes-sociales .contenedor-redes{
+  padding: 5px;
+  font-size: 30px;
+  text-align: center;
+
+  }
+
+    footer .redes-sociales .contenedor-redes p{
+        font-size: 15px;
+        margin-top: 0px;
+    }
+
+    footer .redes-sociales .contenedor-redes a{
+        color: #fff;
+        padding: 15px;
+        margin: 0px 10px 10px 10px;
+        display: inline-block;
+        border-radius: 5px;
+    }
+    footer .redes-sociales .facebook:hover{ background: #1877f2; }
+    footer .redes-sociales .instagram:hover{ background: #e1306c; }
+    footer .redes-sociales .linkedin:hover{ background:  #1da1f2; }
+
+
+    footer .firma{
+        font-size: 15px;
+        text-align: center;
+        flex-wrap: wrap;
+
+    }
+
+    footer .firma p{
+        margin: 0%;
+    }
+
+
+    @media screen and (max-width: 1000px){
+        .lista-seminario{
+            display: block;
+        }
+        .lista-seminarios1{
+            display: none;
+        }
+
+    }
+
+    @media screen and (max-width: 560px){
+
+      header div .center-title{
+        border: solid white 1px;
+        padding: 10px;
+        border-radius: 20px;
+        font-size: 10px;
+    }
+    header div .center-title  a i {
+      font-size: 8px;
+
+    }
+
+        header div h5 a{
+
+            font-size: 12px;
+        }
+
+
+
+        header div div span{
+            font-size: 12px;
+        }
+
+        header div h5 a .icono{
+
+            font-size: 12px;
+        }
+
+        header div a .icono{
+
+          font-size: 14px;
+        }
+
+        header div a span{
+
+            font-size: 12px;
+        }
+
+        .box-video{
+          padding: 0px;
+          margin: 0px;
+        }
+        .box-video .columna{
+          padding: 0px;
+        }
+        .box-video .columna .youtube-wraper {
+            width: 100%;
+            // margin: auto;
+            margin: 0%;
+        }
+
+        .box-video .columna .youtube-wraper .video-youtube{
+
+          border: 3px solid black;
+          border-radius: 5px;
+          // height: 0;
+          overflow: hidden;
+          padding-bottom:60%;
+          padding-top: 30%;
+          position: relative;
+
+        }
+
+
+        .responsive ul li{
+          margin-left:15px;
+
+        }
+
+        .responsive ul li .responsive-element{
+          // display: flex;
+          // flex-direction: column;
+          font-size: 15px;
+        }
+
+    }
+
+    @media screen and (max-width: 480px){
+
+      .box-video{
+        padding: 0px;
+        margin: 0px;
+      }
+      .box-video .columna{
+        padding: 0px;
+      }
+      .box-video .columna .youtube-wraper {
+          width: 100%;
+          // margin: auto;
+          margin: 0%;
+      }
+
+      .box-video .columna .youtube-wraper .video-youtube{
+
+        border: 3px solid black;
+        border-radius: 5px;
+        // height: 0;
+        overflow: hidden;
+        padding-bottom:60%;
+        padding-top: 20%;
+        position: relative;
+
+      }
+
+
+      .responsive ul li{
+        margin-left: 15px;
+      }
+      .responsive ul li .responsive-element{
+        // display: flex;
+        // flex-direction: column;
+        font-size: 13px;
+      }
+    }

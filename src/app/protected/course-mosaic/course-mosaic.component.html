@@ -1,0 +1,31 @@
+<div class="courses">
+      <app-header></app-header>
+
+      <section class="section-cursos">
+        <div class="contenedor-section">
+          <div class="contenedor-curso">
+                <div class="card" style="width: 18rem; margin-bottom: 20px;" *ngFor="let course of cursos; let i=index ">
+                  <img [src]="course.img" class="card-img-top"
+                  alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title">CURSO: {{course.name}}</h5>
+                    <p class="card-text">{{course.descripcion}}</p>
+                    <div *ngIf="course.access; else optionOne">
+                      <button (click)="cambiaboton(i)"  [class]="course.colorB" type="button"><i [class]="course.iconoB" style="margin-right: 15px;"></i>{{course.etiquetaB}}</button>
+
+                    </div>
+                    <ng-template #optionOne>
+                      <button (click)="paymentButton(i)"  [class]="course.colorB" type="button"><i [class]="course.iconoB" style="margin-right: 15px;"></i>{{course.etiquetaB}}</button>
+                    </ng-template>
+
+                  </div>
+                </div>
+          </div>
+        </div>
+      </section>
+
+      <app-footer></app-footer>
+</div>
+
+
+

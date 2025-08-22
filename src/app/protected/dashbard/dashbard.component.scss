@@ -1,0 +1,348 @@
+
+header{
+    width: 90%;
+    /* width: 200px; */
+    background: rgba(0,0,0,.7);
+    /* margin: 10px; */
+    /* border-radius: 8px; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px;
+    margin: 10px 15px;
+    border-radius: 10px;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    color: white;
+}
+
+header .div-cont {
+    text-align: center;
+    padding: 5px;
+}
+
+header .div-cont a:hover{
+  animation: pulse;
+  animation-duration: 1s;
+}
+
+header .div-cont h2{
+    background: #fff;
+    padding: 10px;
+    border-radius: 30%;
+}
+
+header .div-cont h2 div{
+    border: 2px solid #000000;
+    padding: 0px 5px;
+    border-radius: 30%;
+
+}
+header .div-cont h2 div a{
+    color: #000000;
+
+}
+
+header div a{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    padding: 10px 0;
+}
+
+header div a .icono{
+    font-size: 25px;
+    color: white;
+}
+
+
+header div a span {
+
+    display: block;
+    margin: 10px 0;
+}
+//url('../../../assets/images/login-dash/sun-garden.jpg')
+
+.titulo-central{
+  padding: 10px;
+  text-align: center;
+  margin-top: 30px;
+}
+.section-cursos{
+    // background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),url('../../../assets/images/login-dash/mountains-20.jpg') ;
+    // background-position: center;
+    // background-size: cover;
+    // min-height: calc(100vh - 92px - 196px);
+    padding: 15px;
+    margin:  15px;
+    /* border-radius: 1%; */
+    width: 80%;
+
+    // overflow:auto;
+}
+
+.section-cursos .contenedor-section{
+    overflow: hidden;
+    padding: 15px;
+    animation: fadeInLeft;
+    animation-duration: 4s;
+
+}
+
+.section-cursos .contenedor-section .titulo{
+
+    // font-size: 34px;
+    /*tamaño de la letra*/
+    line-height:34px;
+    /* altura del salto de linea o distancia entre una linea de texto y otra*/
+    margin-bottom: 40px;
+    font-weight: 500;
+    /* tiene  que ver con el grosor de la letra */
+    color: white;
+    text-align: center;
+
+}
+
+.section-cursos .contenedor-section .contenedor-curso{
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+}
+
+.section-cursos .contenedor-section .contenedor-curso .mosaico-curso{
+    background:whitesmoke ;
+    width: 23%;
+    margin: 0 20px 40px 20px;
+    margin-bottom: 40px;
+    padding: 10px;
+    /* color: #3b3d3d43; */
+    border: solid #3b3d3d43 3px;
+    /* border: solid rgb(147, 102, 102) 5px; */
+    border-radius: 3px;
+}
+
+.section-cursos .contenedor-section .contenedor-curso .mosaico-curso:hover{
+    animation: pulse;
+    animation-duration: 1s;
+    cursor: pointer;
+
+}
+
+// .section-cursos .contenedor-section .contenedor-curso .card{
+
+
+
+// }
+.section-cursos .contenedor-section .contenedor-curso .card:hover{
+  animation: pulse;
+  animation-duration: 1s;
+  cursor: pointer;
+
+}
+.section-cursos .contenedor-section .contenedor-curso .mosaico-curso .thumb{
+    width: 100%;
+    margin-bottom: 10px;
+
+}
+
+.section-cursos .contenedor-section .contenedor-curso .mosaico-curso .thumb img{
+    width: 100%;
+    vertical-align: top;
+    border-radius: 10px;
+}
+
+// .section-cursos .contenedor-section .contenedor-curso .mosaico-curso .descripcion{
+//     // text-align: center;
+
+// }
+
+.section-cursos .contenedor-section .contenedor-curso .mosaico-curso .descripcion .nombre{
+    /* border-bottom: solid #000 5px;*/
+    // background: #3e016f;
+    background: #000000;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #434343, #000000);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #434343, #000000);
+    border-radius: 30px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 10px;
+    text-align: center
+    /* border-bottom: solid #000 1px; */
+    // text-decoration: underline;
+}
+
+.section-cursos .contenedor-section .contenedor-curso .mosaico-curso .descripcion .categorias{
+    text-align: justify;
+}
+
+footer{
+    width: 90%;
+    padding:10px;
+    margin: 10px 15px;
+
+    background: rgb(0, 0, 0 ,.3);
+    color: white;
+    border-radius: 10px;
+    position: static;
+    }
+
+  footer .redes-sociales .contenedor-redes{
+    padding: 5px;
+    font-size: 30px;
+    text-align: center;
+  }
+
+    footer .redes-sociales .contenedor-redes p{
+        font-size: 15px;
+        margin-top: 0px;
+    }
+
+    footer .redes-sociales .contenedor-redes a{
+        color: #fff;
+        padding: 15px;
+        margin: 0px 10px 10px 10px;
+        display: inline-block;
+        border-radius: 5px;
+    }
+    footer .redes-sociales .facebook:hover{ background: #1877f2; }
+    footer .redes-sociales .instagram:hover{ background: #e1306c; }
+    footer .redes-sociales .linkedin:hover{ background:  #1da1f2; }
+
+
+    footer .firma{
+        font-size: 15px;
+        text-align: center;
+        flex-wrap: wrap;
+
+    }
+
+    footer .firma p {
+        margin: 0%;
+    }
+
+
+
+    @media screen and (max-width: 1170px) {
+
+        .section-cursos .contenedor-section .contenedor-curso .mosaico-curso{
+            background:whitesmoke ;
+            width: 27%;
+            margin: 0 20px 40px 20px;
+            margin-bottom: 40px;
+            padding: 10px;
+            /* color: #3b3d3d43; */
+            border: solid #3b3d3d43 3px;
+            /* border: solid rgb(147, 102, 102) 5px; */
+            border-radius: 3px;
+        }
+
+    }
+
+
+    @media screen and (max-width: 400px) {
+
+        .section-cursos .contenedor-section .contenedor-curso .mosaico-curso{
+            // background:whitesmoke ;
+            width:  90%;
+            // margin: 0 20px 40px 20px;
+            // margin-bottom: 40px;
+            // padding: 10px;
+            /* color: #3b3d3d43; */
+            // border: solid #3b3d3d43 3px;
+            /* border: solid rgb(147, 102, 102) 5px; */
+            // border-radius: 3px;
+        }
+
+
+    }
+
+    @media screen and (max-width: 1000px){
+
+        header div h2 a{
+
+            font-size: 20px;
+        }
+
+        header div div span{
+            font-size: 12px;
+        }
+
+        header div a .icono{
+
+            font-size: 15px;
+        }
+
+        header div a span{
+
+            font-size: 10px;
+        }
+    }
+
+    @media screen and (max-width: 900px) {
+
+
+        .section-cursos .contenedor-section .contenedor-curso{
+
+            // display: flex;
+            // flex-direction: row;
+            // flex-wrap: wrap;
+            justify-content: space-around;
+
+        }
+
+        .section-cursos .contenedor-section .contenedor-curso .mosaico-curso{
+            background:whitesmoke ;
+            width:  33%;
+            margin: 0 20px 40px 20px;
+            margin-bottom: 40px;
+            padding: 10px;
+            /* color: #3b3d3d43; */
+            border: solid #3b3d3d43 3px;
+            /* border: solid rgb(147, 102, 102) 5px; */
+            border-radius: 3px;
+        }
+
+    }
+
+    @media screen and (max-width: 615px) {
+
+        .section-cursos .contenedor-section .contenedor-curso .mosaico-curso{
+            // background:whitesmoke ;
+            width:  37%;
+            // margin: 0 20px 40px 20px;
+            // margin-bottom: 40px;
+            // padding: 10px;
+            /* color: #3b3d3d43; */
+            // border: solid #3b3d3d43 3px;
+            /* border: solid rgb(147, 102, 102) 5px; */
+            // border-radius: 3px;
+        }
+
+
+    }
+
+    @media screen and (max-width: 500px) {
+
+        .section-cursos .contenedor-section .contenedor-curso .mosaico-curso{
+            // background:whitesmoke ;
+            width:  70%;
+            // margin: 0 20px 40px 20px;
+            // margin-bottom: 40px;
+            // padding: 10px;
+            /* color: #3b3d3d43; */
+            // border: solid #3b3d3d43 3px;
+            /* border: solid rgb(147, 102, 102) 5px; */
+            // border-radius: 3px;
+        }
+
+
+    }
+
